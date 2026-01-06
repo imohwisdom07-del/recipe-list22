@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: hsl(36, 94%, 88%);
+   display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 50px;
+}
+.container {
+  width: 650px ;
+  background-color: hsl(0, 0%, 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 25px;
+}
+.container img {
+  width: 600px;
+  padding-block: 20px;
+  border-radius: 25px;
+}
+.talk{
+  padding: 20px;
+  color: rgb(187, 178, 178);
+}
+.prepare{
+  margin-top: 20px;
+  color: hsl(332, 71%, 25%);
+  background-color: hsl(332, 26%, 49%);
+  width: 573px;
+  padding: 10px;
+  border-radius: 10px;
+}
+.list{
+  color: black;
+  margin-top: 10px;
+  padding-inline: 20px;
+}
+.list li{
+  padding: 3px;
+}
+.ingro{
+  margin-top: 20px;
+  color: hsl(14, 45%, 36%);
+  list-style-position: inside;
+}
+.ingro li{
+  padding: 5px;
+  padding-inline: 5px;
+  color: black;
+}
+.ingro hr{
+  margin-top: 30px;
+}
+.instruct{
+  margin-top: 20px ;
+  color: hsl(14, 45%, 36%);
+}
+.eggs{
+  color: black;
+  margin: 15px;
+}
+.eggs hr{
+  margin-top: 30px;
+}
+.eggs li{
+  padding: 4px;
+}
+.nutrient{
+  color: hsl(14, 45%, 36%);
+  margin-top: 15px;
+} 
+.nutrient p{
+  color: black;
+  padding-top: 20px;
+}
+.numbers{
+position: relative;
+padding-left: 300px;
+bottom: 19px;
+font-size: 18px;
+}
+.numbers{
+  font-size: bold;
+}
+
+
+
+
